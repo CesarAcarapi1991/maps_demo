@@ -1,0 +1,4 @@
+[
+  { "nombre": "Casa", "archivo": "assets/.env.home" },
+  { "nombre": "Oficina", "archivo": "assets/.env.oficina" }
+]
